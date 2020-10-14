@@ -1,1 +1,1 @@
-CS (Computer Science)
+[CS Question](https://github.com/juthor/TIL/wiki/CS-Question)  
