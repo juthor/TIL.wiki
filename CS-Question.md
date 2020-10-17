@@ -17,4 +17,5 @@
 
 
 [REFERENCE SITE]
-https://m.blog.naver.com/PostView.nhn?blogId=top60331&logNo=220607495921&proxyReferer=https:%2F%2Fwww.google.com%2F [Lexcer, Token, Parsing]
+https://m.blog.naver.com/PostView.nhn?blogId=top60331&logNo=220607495921&proxyReferer=https:%2F%2Fwww.google.com%2F [Lexcer, Token, Parsing]  
+https://coding-groot.tistory.com/75 [Lexcer, Token, Parsing]
